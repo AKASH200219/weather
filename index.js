@@ -29,7 +29,7 @@ function clk(){
          
     }) 
      .catch((err) => {
-        content.innerHTML = `<p style="color:red;">${err.message}</p>`;
+        content.innerHTML = `<p style="color:red;">City is not found</p>`;
     });
     
 }
