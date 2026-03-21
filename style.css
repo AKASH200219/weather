@@ -1,0 +1,49 @@
+
+ body {
+    margin: 0;
+    height: 100vh;
+    background: 
+        linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url("cloud1.jpg");
+    background-size: cover;
+    background-position: center;
+}
+.icon {
+    font-size: 30px;
+    color: rgb(179, 169, 36); 
+    
+}
+.btn:hover{
+    background-color: red;
+    
+}
+.brd{
+    background: 
+        linear-gradient(rgba(79, 172, 254, 0.7), rgba(0, 242, 254, 0.7)),url("water.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: rgba(8, 1, 7, 0.979);
+    border-radius: 20px;
+    font-weight: bold;
+}
+.lat { color: #ff4d4d; }
+.lon { color: #465b66; }
+.fa-wind{ color: #378150; }
+.pre { color: #ffd700; }
+.vis { color: #cc99ff; }
+.mi{color: rgb(54, 28, 173);}
+.ma{color: #a16117;}
+
+.bitcount-prop-single-cd {
+ 
+  font-family: "Lobster", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+.ubuntu-condensed-regular {
+  font-family: "Ubuntu Condensed", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+
