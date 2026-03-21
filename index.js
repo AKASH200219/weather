@@ -27,8 +27,9 @@ function clk(){
 
 
          
-    }) .catch(() => {
-        content.innerHTML ="Country is not found"   ;
+    }) 
+     .catch((err) => {
+        content.innerHTML = `<p style="color:red;">${err.message}</p>`;
     });
     
 }
