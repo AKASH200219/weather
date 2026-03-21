@@ -29,7 +29,7 @@ function clk(){
          
     }) 
      .catch((err) => {
-        content.innerHTML = `<p style="color:red;text-align:center;">City is not found</p>`;
+        content.innerHTML = `<p style="text-align: center; color :red;">City is not found</p>`;
     });
     
 }
